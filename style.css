@@ -1,0 +1,874 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Quantico', sans-serif;
+    font-weight: 700;
+    max-width: 100%;
+}
+
+header{
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #000000;
+width: 100%;
+gap: 50px;
+}
+ 
+header p{
+    color: white;
+}
+
+.header-div-logo-container{
+    display: flex;
+    gap: 20px;
+    padding: 14px;
+}
+.header-div-logo1{
+    display: grid;
+}
+    .header-div-logo1 p{
+        font-size: 15px;
+    }
+
+.header-div-logo1 img{
+      filter: grayscale(100%) contrast(0) brightness(0.7);
+      width: 162px;
+      height: auto;
+}
+.header-div-logo2 img{
+    width: 120px;
+    height: auto;
+}
+.header-div-number {
+    display: flex;
+    font-size: 15px;
+    gap: 10px;
+    align-items: center;
+    font-size: 25px;
+   
+}
+.header-div-number img{
+width: 21px;
+height: auto;
+filter: brightness(0) invert(1);
+}
+hr{
+    color: white;
+    height: 20px;
+    margin-top: 20px;
+}
+.header-div-location{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.header-div-location img{
+    width: 20px;
+    height: 31px;
+    filter: brightness(0) invert(1);
+    
+}
+
+/*Меню*/
+main{
+    padding: 0;
+    margin: 0;
+}
+.navigation-container{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 80px;
+background-color: black;
+border-top: solid 1px gray;
+padding: 10px;
+}
+
+.navigation-container a{
+text-decoration: none;
+font-size: 14px;
+color: white;
+}
+.navigation-container a:hover{
+text-decoration:underline;
+}
+
+.navigation-container1{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+}
+.navigation-container2{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+}
+
+/*Большая картинка*/
+.div-main-img{
+    width: 100%;
+    height: auto;
+    
+}
+.div-main-img img {
+    display: block;
+    width: 100%;
+}
+
+.div-main-text-button-container {
+    position: absolute;
+    z-index: 999;
+    top: 17%;
+    left: 50%; 
+    transform: translateX(-50%); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1140px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+
+.div-main-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(
+    90deg,
+        transparent 0%,           
+        rgba(0, 0, 0, 0.1) 20%,
+        rgba(0, 0, 0, 0.2) 50%,
+        rgba(0, 0, 0, 0.1) 80%,
+        transparent 100%          
+    );
+    width: 100%;
+    padding: 25px 20px;
+    box-sizing: border-box;
+}
+.main-text1{
+    color: white;
+    font-size: 40px;
+   
+}
+.main-text2{
+color: #00CABF;
+font-size: 40px;
+
+}
+.btn-main {
+    width: 300px;
+    height: 60px;
+    margin-top: 10px;
+    color: white;
+    background-color: #00CABF;
+    border: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-main:hover {
+    background-color: #02857e;
+}
+
+/*Таймер*/
+.timer-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px; 
+    width: 100%;
+    background-color: #F3F3F3;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.timer-text {
+    text-align: center;
+    margin: 0;
+}
+
+.timer-text h3{
+    padding: 20px;
+}
+
+.btn-timer {
+    width: 300px;
+    height: 60px;
+    margin: 0; 
+    background-color: #00CABF;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn-timer:hover {
+    background-color: #02857e;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    gap: 20px;
+    padding-top: 100px;
+}
+.car-card-m6{
+    position: relative;
+    margin-top: 22px;
+    width: 560px;
+    height: auto;
+    background-color: #F3F3F3;
+}
+
+.in-stock-m6{
+    position: absolute;
+    z-index: 999;
+    padding: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #00CABF;
+    left: 310px;
+    top: -25px;
+    max-width: 187px;
+    min-width: 187px;
+    text-align: center;
+}
+
+
+.in-stock-dargo{
+    position: absolute;
+    z-index: 999;
+    padding: 15px;
+    background-color: #00CABF;
+    left: 310px;
+    top: -25px;
+    color: white;
+    max-width: 187px;
+    min-width: 187px;
+    text-align: center;
+}
+.footer-benefit{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+    padding-left: 50px;
+    padding-top: 20px;
+     
+}
+.footer-benefit-info-btn{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+ 
+}
+.footer-benefit-info-btn h2{
+    font-size: 20px;
+}
+.appointment{
+    display: flex;
+    gap: 10px;
+}
+
+.footer-benefit-info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.footer-benefit-info span{
+    font-size: 30px;
+}
+.price{
+    color: #00CABF;
+}
+
+.appointment button{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #00CABF;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: center;
+    font-size: 20px;
+}
+.appointment button:hover{
+    color: #b8b8b8;
+    background-color: #02857e;
+}
+
+.footer-benefit-btn p{
+font-size: 18px;
+}
+.gifts{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    gap: 10px;
+    padding-top: 50px;
+}
+.gifts-text-block{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+/*Иконки*/
+.icon-outline{
+    width: 29px;
+    height: 29px;
+    background-color: #00CABF;
+    color: white;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.icon-card ,svg ,.icon-gift ,.icon-shield{
+    width: 29px;
+    height: 29px;
+    background-color: #000000;
+    color: white;
+    padding: 10px;
+    border-radius: 50px;
+}
+.gifts-text-icon{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+.gifts-text-icon p{
+ font-weight: normal;
+}
+
+
+/*Кнопки в конце страницы*/
+.footer-block-btn{
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+align-items: center;
+gap: 10px;
+margin-top: 20px;
+margin-bottom: 50px;
+}
+.btn-price{
+    background-color: #00CABF;
+    color:white;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    width: 480px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.btn-price:hover{
+    background-color: #02857e;
+}
+
+.btn-kredit{
+    background-color: #000000;
+    color:white;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    width: 480px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: normal; 
+}
+.btn-kredit:hover{
+background-color: #303030;
+}
+.btn-comlectation{
+    background-color: none;
+    color:rgb(0, 0, 0);
+    padding: 15px;
+    border: solid 1 px black;
+    cursor: pointer;
+    width: 480px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+/*Скрытая форма*/
+
+.btn-form{
+    background-color: #00CABF;
+    color:white;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    width: 480px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.btn-form:hover{
+    background-color: #02857e;
+}
+#popup-form input{
+    border: solid 1px #00CABF;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.form-text{
+    display: grid;
+    gap: 10px;
+
+}
+
+.form-container{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;
+}
+
+.form-text h2{
+    color: #00CABF;
+}
+
+ul span{
+    color: #00CABF;
+}
+.btn-inpt{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.fancybox-close-small {
+    background: white !important;
+    border-radius: 50% !important;
+    width: 56px !important;
+    height: 56px !important;
+    top: 10px !important;
+    right: 5px !important;
+}
+
+.fancybox-close-small svg path {
+    fill: rgb(255, 255, 255) !important;    
+    font-size: 35px;
+}
+
+
+
+
+/*Адаптив*/
+
+@media(max-width:767px){
+    header{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .header-div-location p{
+        font-size: 13px;
+        padding-bottom: 5px;
+    }
+ 
+    .navigation-container1{
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+        align-items: start;
+    }
+    .navigation-container2{
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+        align-items: start;
+    }
+    .main-text1{
+        font-size: 25px;
+    }
+    footer{
+        flex-direction: column;
+    }
+ .footer-benefit-info-btn{
+    gap: 30px;
+ }
+
+
+.in-stock-m6{
+    left: 160px;
+    top: -25px;
+}
+
+
+.in-stock-dargo{
+    left: 160px;
+    top: -25px;
+}
+
+
+ .footer-benefit-info-btn h2,p{
+font-size: 16px;
+ }
+ 
+ .footer-benefit{
+    padding-left: 35px;
+    padding-top: 10px;
+ }
+ .gifts-text-block{
+    padding: 10px;
+ }
+ .gifts-text-block p{
+    font-size: 12px;
+ }
+
+
+  #popup-form {
+        width: 100% !important;
+    }
+    
+    #popup-form > div {
+        padding: 15px !important;
+        min-width: auto !important;
+    }
+    
+    #popup-form h3 {
+        font-size: 18px !important;
+    }
+    
+    #popup-form p {
+        font-size: 12px !important;
+    }
+    
+    #popup-form input {
+        padding: 10px !important;
+        font-size: 14px !important;
+    }
+    
+    #popup-form button {
+        padding: 10px !important;
+        font-size: 14px !important;
+    }
+    
+    .form-container {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    
+    .btn-inpt {
+        width: 100% !important;
+    }
+    
+    .btn-inpt button {
+        width: 100% !important;
+    }
+    
+    ul {
+        padding-left: 15px !important;
+    }
+    
+    ul li {
+        font-size: 11px !important;
+    }
+.div-main-text-button-container{
+   
+    top: 390px;
+}
+.div-main-text span{
+    font-size: 12px;
+
+}
+
+
+
+
+
+.div-main-img {
+    position: relative;
+}
+
+/* Абсолютный блок */
+.div-main-text-button-container {
+    position: absolute;
+    top: 10%;        /* вместо фиксированных px */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;      /* вместо фиксированной ширины */
+    max-width: 1140px;
+}
+
+.div-main-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(
+    90deg,
+        transparent 0%,           
+        rgba(0, 0, 0, 0.1) 20%,
+        rgba(0, 0, 0, 0.2) 50%,
+        rgba(0, 0, 0, 0.1) 80%,
+        transparent 100%          
+    );
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn-main {
+    width: 250px;
+    height: 50px;
+    margin-top: 0;
+    color: white;
+    background-color: #00CABF;
+    border: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+}
+
+
+
+/*планшеты*/
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    header {
+        gap: 20px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    
+    .div-main-text-button-container{
+        top: 500px;
+    }
+    .header-div-logo1 img {
+        width: 130px;
+    }
+    
+    .header-div-logo2 img {
+        width: 100px;
+    }
+    
+    .header-div-number {
+        font-size: 20px;
+    }
+    
+    .header-div-location p {
+        font-size: 12px;
+    }
+    
+    .navigation-container {
+        gap: 30px;
+    }
+    
+    .navigation-container1,
+    .navigation-container2 {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+    
+    footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+  
+    .car-card-m6 {
+        width: 90%;
+        max-width: 560px;
+    }
+    .footer-benefit-info-btn {
+        gap: 50px;
+    }
+    
+    .footer-benefit-info-btn h2,
+    .footer-benefit-info-btn p {
+        font-size: 16px;
+    }
+    
+    .footer-benefit {
+        padding-left: 35px;
+        padding-top: 15px;
+    }
+    
+    .footer-benefit-info span {
+        font-size: 24px;
+    }
+    
+    .price {
+        font-size: 28px;
+    }
+    
+    .gifts-text-block {
+        padding: 10px;
+    }
+    
+    .gifts-text-block p {
+        font-size: 12px;
+    }
+    
+    .btn-price,
+    .btn-kredit,
+    .btn-comlectation,
+    .btn-form {
+        width: 400px;
+        font-size: 16px;
+    }
+    
+    .div-main-img {
+        width: 100%;
+    }
+    
+    .div-main-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    
+   
+.div-main-img {
+    position: relative;
+}
+
+/* Абсолютный блок */
+.div-main-text-button-container {
+    position: absolute;
+    top: 10%;        
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;     
+    max-width: 1140px;
+}
+
+    .div-main-text{
+        padding: 0;
+    }
+   
+    
+    .div-main-text span,
+    .main-text1,
+    .main-text2 {
+        font-size: 28px;
+    }
+    
+    .btn-main {
+        width: 260px;
+        height: 55px;
+        font-size: 14px;
+    }
+    
+    .timer-container {
+        padding: 30px 20px;
+    }
+    
+    .timer-text h3 {
+        font-size: 18px;
+    }
+    
+    #popup-form {
+        width: 95% !important;
+        max-width: 700px !important;
+    }
+    
+    #popup-form > div {
+        padding: 30px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+    
+    #popup-form img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
+    
+    #popup-form h3 {
+        font-size: 24px !important;
+    }
+    
+    #popup-form p {
+        font-size: 14px !important;
+    }
+    
+    #popup-form input {
+        padding: 14px !important;
+        font-size: 16px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+    
+    #popup-form button {
+        padding: 14px !important;
+        font-size: 16px !important;
+        width: auto !important;
+        min-width: 150px !important;
+        display: inline-block !important;
+    }
+    
+    .form-container {
+        gap: 30px !important;
+        flex-wrap: wrap !important;
+    }
+    
+    ul li {
+        font-size: 13px !important;
+    }
+    
+    .fancybox-close-small {
+        width: 40px !important;
+        height: 40px !important;
+    }
+}
+
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    header{
+        padding: 0px;
+        margin: 0px;
+    }
+
+.fancybox-close-small svg {
+    width: 45px !important;
+    height: 45px !important;
+    display: block !important;
+}
+
+.fancybox-close-small svg path {
+    fill: rgb(255, 255, 255) !important;
+}
+
+
+.fancybox-close-small {
+    right: -75px !important;  /* вылезет наружу */
+    top: -5px !important;
+}
+
+
+}

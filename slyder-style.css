@@ -1,0 +1,52 @@
+/* Контейнер слайдера */
+.swiper {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    margin-top: 40px;
+}
+
+/* Картинки внутри слайдов */
+.swiper-slide img {
+    width: 100%;
+    display: block;
+}
+
+/* Точки пагинации */
+.swiper-pagination {
+    display: flex !important;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+    position: relative;
+}
+
+.swiper-pagination-bullet {
+    width: 24px !important;
+    height: 24px !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+    margin: 0 !important;
+    border-radius: 50%;
+}
+
+/* Цвета точек (порядок: 1-черный, 2-серый, 3-светло-серый) */
+.swiper-pagination-bullet:nth-child(1) { 
+    background-color: black !important; 
+}
+.swiper-pagination-bullet:nth-child(2) { 
+    background-color: gray !important; 
+}
+.swiper-pagination-bullet:nth-child(3) { 
+    background-color: #b0b0b0 !important; 
+}
+
+.swiper-pagination-bullet:nth-child(4) { 
+    background-color: red !important; 
+}
+/* Активная точка — белая обводка + тень */
+.swiper-pagination-bullet-active {
+    outline: 2px solid white !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 2px rgba(0,0,0,0.4) !important;
+}
